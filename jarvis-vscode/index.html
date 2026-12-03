@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#06111f" />
+  <title>JARVIS · Assistente histórico</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="rail">
+      <div class="brand-mark"><span>J</span></div>
+      <button class="rail-button active" title="Assistente" aria-label="Assistente">◉</button>
+      <button class="rail-button" id="historyToggle" title="Limpar conversa" aria-label="Limpar conversa">↺</button>
+      <div class="rail-bottom"><span class="status-dot"></span></div>
+    </aside>
+    <main class="main-panel">
+      <header class="topbar">
+        <div class="wordmark">JARVIS<span class="wordmark-dot">.</span><span class="wordmark-sub">INTELIGÊNCIA HISTÓRICA</span></div>
+        <div class="top-meta"><span class="live-dot"></span><span>SISTEMA ONLINE</span><span class="divider"></span><span id="clock">--:--:--</span></div>
+      </header>
+
+      <section class="workspace">
+        <div class="hero">
+          <div class="eyebrow"><span class="eyebrow-line"></span> SEU ASSISTENTE PESSOAL</div>
+          <h1>Conhecimento,<br><em>ao seu comando.</em></h1>
+          <p class="hero-copy">Explore a história da humanidade. Pergunte, descubra e conecte ideias — em português.</p>
+        </div>
+
+        <div class="orb-stage" id="orbStage" aria-label="Esfera azul do Jarvis">
+          <div class="orb-grid"></div>
+          <div class="orb-glow"></div>
+          <div class="orb">
+            <div class="orb-shine"></div><div class="orb-core"></div>
+            <div class="orb-ring ring-one"></div><div class="orb-ring ring-two"></div>
+            <div class="orb-ring ring-three"></div>
+          </div>
+          <div class="orb-caption"><span class="caption-line"></span><span id="orbStatus">AGUARDANDO SUA PERGUNTA</span><span class="caption-line"></span></div>
+        </div>
+
+        <div class="chat-area">
+          <div class="messages" id="messages" aria-live="polite">
+            <div class="message assistant-message welcome-message">
+              <div class="avatar">J</div><div class="bubble"><div class="message-label">JARVIS <span>· AGORA</span></div><p>Olá. Sou seu assistente histórico. Posso ajudar com acontecimentos, personagens e conexões entre épocas. O que gostaria de explorar?</p></div>
+            </div>
+          </div>
+          <div class="composer-wrap">
+            <form id="chatForm" class="composer">
+              <input id="prompt" type="text" autocomplete="off" placeholder="Pergunte algo sobre história ou qualquer outro tema..." aria-label="Digite sua pergunta" />
+              <button id="micButton" class="icon-button mic-button" type="button" title="Falar pergunta" aria-label="Falar pergunta">⌕</button>
+              <button class="send-button" type="submit" aria-label="Enviar pergunta"><span>ENVIAR</span><b>↗</b></button>
+            </form>
+            <div class="composer-foot"><span>ENTER PARA ENVIAR</span><span><i class="mini-lock">◇</i> RESPOSTAS COM FONTES DA WIKIPÉDIA</span></div>
+          </div>
+          <div class="suggestions">
+            <span class="suggestion-label">EXPERIMENTE</span>
+            <button class="suggestion" data-prompt="Como começou a Revolução Francesa?">Revolução Francesa <span>↗</span></button>
+            <button class="suggestion" data-prompt="Quem foi Cleópatra?">Quem foi Cleópatra? <span>↗</span></button>
+            <button class="suggestion" data-prompt="Conte uma curiosidade sobre a história do Brasil">História do Brasil <span>↗</span></button>
+          </div>
+        </div>
+      </section>
+      <footer class="footer"><span>JARVIS v1.0</span><span>CONHECIMENTO EM CONSTANTE EXPANSÃO</span><span>FEITO PARA CURIOSOS <b>✳</b></span></footer>
+    </main>
+  </div>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
